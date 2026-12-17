@@ -1,5 +1,5 @@
 import { GoogleGenAI } from '@google/genai';
-import type { ClarityResponse, StudyChunk } from '../src/types.ts';
+import type { ClarityResponse, StudyChunk } from '../src/types';
 
 const RESPONSE_SCHEMA = {
   type: 'object',

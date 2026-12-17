@@ -1,4 +1,4 @@
-import { analyzeTextWithGemini } from '../server/analyzeWithGemini.ts';
+import { analyzeTextWithGemini } from '../server/analyzeWithGemini';
 
 interface VercelReq {
   method?: string;
