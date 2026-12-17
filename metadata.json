@@ -1,0 +1,6 @@
+{
+  "name": "ClarityRead",
+  "description": "Turn dense academic walls of text into calm, dyslexia- and ADHD-friendly learning chunks with free read-aloud, inline jargon definitions, and active recall.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
